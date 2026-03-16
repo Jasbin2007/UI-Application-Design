@@ -1,0 +1,71 @@
+{
+  "users": [
+    {
+      "name": "Jasbin",
+      "email": "jasbin@gmail.com",
+      "password": "12345",
+      "role": "admin",
+      "id": 1
+    },
+    {
+      "name": "Harshita",
+      "email": "harshita@gmail.com",
+      "password": "23456",
+      "role": "student",
+      "id": 2
+    },
+    {
+      "name": "Divona",
+      "email": "divo@gmail.com",
+      "password": "11111",
+      "role": "student",
+      "id": 3
+    },
+    {
+      "name": "Ahinikshiya",
+      "email": "ahi@gmail.com",
+      "password": "22222",
+      "role": "student",
+      "id": 4
+    }
+  ],
+  "courses": [
+    {
+      "title": "java",
+      "duration": "2 weeks",
+      "id": 1
+    },
+    {
+      "id": 2,
+      "title": "python",
+      "duration": "5 weeks"
+    },
+    {
+      "title": "c",
+      "duration": "3 weeks",
+      "id": 3
+    },
+    {
+      "id": 4,
+      "title": "c++",
+      "duration": "4 weeks"
+    }
+  ],
+  "enrollments": [
+    {
+      "userid": 4,
+      "courseid": 1,
+      "id": 1
+    },
+    {
+      "userid": 4,
+      "courseid": 2,
+      "id": 2
+    },
+    {
+      "userid": 4,
+      "courseid": 4,
+      "id": 3
+    }
+  ]
+}
